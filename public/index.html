@@ -46,7 +46,7 @@ header{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px so
 .ph{position:relative;border-radius:28px;overflow:hidden}.ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}.ph>i{position:absolute;top:-60px;animation:fall 9s linear infinite}
 .ph p{position:absolute;inset:auto 14px 14px;background:#140e0be6;border-radius:16px;padding:12px 18px;font-weight:600;line-height:1.35}
 .soon{position:absolute;left:14px;bottom:96px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:#fff;background:#140e0be6;border-radius:99px;padding:6px 16px 6px 6px}.soon i{width:38px;height:38px;border-radius:50%;background:var(--gold);display:grid;place-items:center;animation:ring 2s infinite}.soon i::after{content:"";margin-left:3px;border:8px solid transparent;border-left:13px solid var(--dark);border-right:0}
-.ph video{display:block;width:100%;aspect-ratio:4/5;max-height:78vh;object-fit:cover;background:#000}.ph .snd{position:absolute;right:12px;top:12px;min-height:46px;padding:0 18px;border:0;border-radius:99px;background:var(--gold);color:var(--dark);font:800 15px "Golos Text",sans-serif;cursor:pointer}
+.yt{overflow:visible;border-radius:0}.yt iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:18px;background:#000}.snd{display:block;width:100%;min-height:52px;margin-top:12px;border:1.5px solid var(--gold);border-radius:14px;background:none;color:var(--gold);font:800 17px "Golos Text",sans-serif;cursor:pointer}.snd:hover{background:#f2bf5f1f}
 .pts{display:grid;gap:10px;margin:22px 0}.pts li{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:11px 14px;line-height:1.3}.pts b{display:block;font-weight:600}.pts small{color:var(--mute);font-size:15px}.pts .ic{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--wine);color:var(--gold);font-weight:800;font-size:17px}
 @media(max-width:820px){.hero .two>div:first-child{order:0}.ph img{aspect-ratio:1/.86}}
 .cr{display:flex;align-items:center;justify-content:center;gap:16px;padding:0 16px;margin-bottom:clamp(48px,6vw,80px)}.cr p{line-height:1.35}.cr b{display:block;color:var(--gold);font-weight:600}.cr p span{color:var(--mute);font-size:16px}
@@ -147,16 +147,16 @@ const FULL=9990,STEP=1000; /* бастапқы баға және бір моне
 const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)],anim=document.documentElement.classList.contains("anim");
 const sp=n=>Math.round(n).toString().replace(/\B(?=(\d{3})+$)/g,"\u00a0");
 
-/* БІРІНШІ ЭКРАНДАҒЫ ВИДЕО: файл аты, мысалы "video.mp4". Бос тұрса, фото мен «Видео жақында» белгісі көрінеді */
-const VIDEO="video.mp4";
-if(VIDEO){
-  const box=$("vid"),v=document.createElement("video"),b=document.createElement("button"),old=[...box.children];
-  v.src=VIDEO;v.poster="video.webp";v.muted=v.defaultMuted=true;v.autoplay=anim;v.loop=v.playsInline=true;v.controls=!anim;v.preload="metadata";v.setAttribute("aria-label","Қуаныштың бағдарлама туралы видеосы");
-  b.type="button";b.className="snd";b.textContent="Дауысын қосу";
-  b.onclick=()=>{v.muted=false;v.loop=false;v.currentTime=0;v.controls=true;v.play().catch(()=>{});b.remove()};
-  v.onvolumechange=()=>{if(!v.muted)b.remove()};
-  v.onerror=()=>{box.replaceChildren(...old);$("soon").remove()};
-  box.replaceChildren(v,b);if(anim)v.play().catch(()=>{v.controls=true});
+/* БІРІНШІ ЭКРАНДАҒЫ ВИДЕО: YouTube сілтемесіндегі код. Бос тұрса, фото мен «Видео жақында» белгісі көрінеді */
+const YOUTUBE="ohjR_1j8qwA";
+if(YOUTUBE){
+  const box=$("vid"),f=document.createElement("iframe"),b=document.createElement("button"),live=anim?1:0;
+  f.src=`https://www.youtube.com/embed/${YOUTUBE}?autoplay=${live}&mute=${live}&loop=${live}&playlist=${YOUTUBE}&playsinline=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+  f.title="Қуаныштың бағдарлама туралы видеосы";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";
+  b.type="button";b.className="snd";b.textContent=anim?"Дауысын қосып көру":"Видеоны көру";
+  const cmd=(func,...args)=>f.contentWindow.postMessage(JSON.stringify({event:"command",func,args}),"https://www.youtube.com");
+  b.onclick=()=>{cmd("unMute");cmd("setVolume",100);cmd("seekTo",0,true);cmd("playVideo");b.remove()};
+  box.classList.add("yt");box.replaceChildren(f,b);
 }
 
 /* ШӘКІРТТЕР */
