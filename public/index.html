@@ -24,7 +24,7 @@ p,figure,dl,dd{margin:0}ul,ol{margin:0;padding:0;list-style:none}img{display:blo
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,60px);align-items:center}@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
 .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:62px;padding:12px 28px;border-radius:16px;background:var(--gold);color:var(--dark);font-weight:800;font-size:18px;line-height:1.25;text-align:center;text-decoration:none;animation:ring 2s infinite}
 .btn:hover{filter:brightness(1.08)}.btn::after{content:"";position:absolute;inset:-20% auto -20% -40%;width:26%;background:linear-gradient(90deg,#fff0,#fff9,#fff0);transform:skewX(-20deg);animation:glint 2.8s ease-in-out infinite}
-.wa{background:#25c063;color:#04210f;animation-name:ringwa}@media(max-width:560px){.btn{width:100%}}
+.kaspi{background:#d9301f;color:#fff;animation-name:ringk}@keyframes ringk{0%{box-shadow:0 0 0 0 #ff5a4799}80%,100%{box-shadow:0 0 0 18px #ff5a4700}}.wa{background:#25c063;color:#04210f;animation-name:ringwa}@media(max-width:560px){.btn{width:100%}}
 em,.shine{font-style:normal;color:transparent;background:linear-gradient(90deg,#f2bf5f,#fff4d2 45%,#f2bf5f 90%) 0/200% auto;-webkit-background-clip:text;background-clip:text;animation:shine 3.2s linear infinite}
 .coin{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;font:800 28px/1 "Golos Text",sans-serif;color:#7c4c0a;background:radial-gradient(circle at 34% 28%,#fff5d4,#f5c65d 44%,#cc8b20);box-shadow:inset 0 0 0 3px #ffdf98,inset 0 0 0 5px #c48621}
 .coin.sm{width:28px;height:28px;font-size:14px;box-shadow:inset 0 0 0 1.5px #ffdf98,inset 0 0 0 2.5px #c48621}
@@ -130,10 +130,11 @@ dialog{border:0;padding:14px;margin:0;width:100%;height:100%;max-width:none;max-
 </style>
 <section id="baga"><div class="w two"><div><h2 class="rv">Толық бағдарламада <em>не бар?</em></h2><ul class="mods"><li class="rv">6 айлық жаттығу жоспары</li><li class="rv">Тамақтану жүйесі: калория, БЖУ, тамақ кестесі</li><li class="rv">«Читкод» бонус сабақтары</li><li class="rv">Жабық Telegram арна</li></ul></div>
 <div class="card gold buy" id="buyc"><h3>«Күшіңді оят» бағдарламасы</h3><div class="slots" id="s2" aria-hidden="true"></div><p class="fine" id="ex" style="margin:0 0 12px"></p><div><s class="old" style="text-decoration:none">9 990 ₸</s><span class="off">−70%</span></div><div class="sum"><span id="sum">2 990</span> ₸</div>
-<a class="btn wa" id="buy" href="https://wa.me/77477981109">WhatsApp-та қосыламын</a>
-<ol class="steps"><li><i>1</i>Батырманы басып, дайын хабарламаны жібер</li><li><i>2</i>Төлем деректерін алып, 2 990 ₸ аудар</li><li><i>3</i>Чекті сол чатқа сал, арнаға қосамын</li></ol><p class="fine">WhatsApp: +7 747 798 11 09</p></div></div></section>
+<a class="btn kaspi" id="pay" href="https://pay.kaspi.kz/pay/nwfug9px" target="_blank" rel="noopener">Kaspi-мен 2 990 ₸ төлеу</a>
+<a class="btn wa" id="buy" href="https://wa.me/77477981109" target="_blank" rel="noopener">Чекті WhatsApp-қа жіберу</a>
+<ol class="steps"><li><i>1</i>Қызыл батырманы басып, Kaspi-де 2 990 ₸ төле</li><li><i>2</i>Жасыл батырманы басып, чекті WhatsApp-қа жібер</li><li><i>3</i>Чекті тексеріп, жабық Telegram арнаға қосамын</li></ol><p class="fine">Сұрағың бар ма? <a href="https://wa.me/77477981109" target="_blank" rel="noopener" style="color:#fff">+7 747 798 11 09</a></p></div></div></section>
 <section><div class="w"><div class="faq"><h2 class="rv">Жиі қойылатын <em>сұрақтар</em></h2><div style="height:16px"></div><details class="rv"><summary>Залға бұрын бармасам, бола ма?</summary><p>Болады. Бірінші апта залға үйренуге және техниканы жеңіл салмақпен бекітуге арналған.</p></details><details class="rv"><summary>Жеке бақылау бар ма?</summary><p>Жоқ, бұл өзің орындайтын дайын бағдарлама. Әр сабақтың соңында нақты бір тапсырма бар, сондықтан келесі қадамың белгілі.</p></details><details class="rv"><summary>Салмақ қосуға ма, арықтауға ма?</summary><p>Екеуіне де. Күш жаттығулары бірдей, ал калория, кардио және қадам саны мақсатыңа қарай өзгереді.</p></details><details class="rv"><summary>Нәтижеге кепілдік бар ма?</summary><p>Нәтиже жаттығуды, тамақты және ұйқыны қаншалықты ұстанғаныңа, сондай-ақ денеңнің ерекшелігіне байланысты. Бағдарлама анық жүйе береді, орындау өз қолыңда.</p></details><details class="rv"><summary>Жарақатым немесе ауруым бар болса ше?</summary><p>Алдымен дәрігермен кеңес. Жаттығу кезінде ауырсыну сезсең, тоқта.</p></details></div></div></section>
-<section class="end"><div class="w"><h2>Сенің дүйсенбің <em>бүгін басталады</em></h2><a class="btn" href="#baga">2 990 ₸, қосыламын</a></div></section>
+<section class="end"><div class="w"><h2>Сенің дүйсенбің <em>бүгін басталады</em></h2><a class="btn" href="#baga">2 990 ₸ төлеп, қосыламын</a></div></section>
 </main>
 <footer><div class="w"><span>Күшіңді оят, Team Kuanyshko</span><span>Жаттық • Өзгер • Дамы</span><a href="https://wa.me/77477981109">WhatsApp: +7 747 798 11 09</a></div></footer>
 
@@ -185,7 +186,7 @@ const STAGE=[[0,"Бастау нүктесі","Өлшеміңді, салмағ�
 const draw=()=>{
   const d=+$("days").value,from=$("heavy").checked?"heavy":"thin",s=STAGE.filter(e=>d>=e[0]).pop();
   $("body").innerHTML=figure(from,d/180);$("dayOut").textContent=d+"-күн";$("pct").textContent=Math.round(d/1.8)+"%";$("tag").textContent=s[1];$("now").textContent=s[2];
-  const t=`Сәлем, Қуаныш! «Күшіңді оят» бағдарламасына қосыламын. Мақсатым: ${from==="heavy"?"арықтау":"салмақ қосу"}.`;
+  const t=`Сәлем, Қуаныш! «Күшіңді оят» бағдарламасына 2 990 ₸ төледім, чекті жіберемін. Мақсатым: ${from==="heavy"?"арықтау":"салмақ қосу"}.`;
   $("buy").href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
 };
 ["days","thin","heavy"].forEach(i=>{$(i).addEventListener("input",draw);$(i).addEventListener("change",draw)});draw();
