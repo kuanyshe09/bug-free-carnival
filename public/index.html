@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<title>Күшіңді оят бағдарламасы</title>
+<meta name="description" content="Қуаныштың 6 айлық жаттығу және тамақтану бағдарламасы. Салмақ қосуға да, арықтауға да дайын жүйе.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Күшіңді оят: 6 айда денеңді жүйемен өзгерт">
+<meta property="og:description" content="Залға арналған дайын жаттығу жоспары мен тамақтану жүйесі.">
+<meta property="og:image" content="/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f0b09">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0f0b09;--card:#1c1613;--ink:#faf4ea;--mute:#bcb1a2;--line:#3b3028;--gold:#f2bf5f;--wine:#4b1f24;--dark:#251703}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.13;letter-spacing:-.02em;text-wrap:balance}h1{font-size:clamp(34px,4.8vw,60px)}h2{font-size:clamp(28px,3.8vw,43px)}h3{font-size:20px}
+p,figure,dl,dd{margin:0}ul,ol{margin:0;padding:0;list-style:none}img{display:block;max-width:100%;height:auto}
+.w{width:min(1120px,100% - 32px);margin:auto}section{padding:0 0 clamp(48px,7vw,88px)}.lead{color:var(--mute);margin-top:14px;max-width:38em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,30px)}.gold{border-color:var(--gold)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,60px);align-items:center}@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:62px;padding:12px 28px;border-radius:16px;background:var(--gold);color:var(--dark);font-weight:800;font-size:18px;line-height:1.25;text-align:center;text-decoration:none;animation:ring 2s infinite}
+.btn:hover{filter:brightness(1.08)}.btn::after{content:"";position:absolute;inset:-20% auto -20% -40%;width:26%;background:linear-gradient(90deg,#fff0,#fff9,#fff0);transform:skewX(-20deg);animation:glint 2.8s ease-in-out infinite}
+.wa{background:#25c063;color:#04210f;animation-name:ringwa}@media(max-width:560px){.btn{width:100%}}
+em,.shine{font-style:normal;color:transparent;background:linear-gradient(90deg,#f2bf5f,#fff4d2 45%,#f2bf5f 90%) 0/200% auto;-webkit-background-clip:text;background-clip:text;animation:shine 3.2s linear infinite}
+.coin{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;font:800 28px/1 "Golos Text",sans-serif;color:#7c4c0a;background:radial-gradient(circle at 34% 28%,#fff5d4,#f5c65d 44%,#cc8b20);box-shadow:inset 0 0 0 3px #ffdf98,inset 0 0 0 5px #c48621}
+.coin.sm{width:28px;height:28px;font-size:14px;box-shadow:inset 0 0 0 1.5px #ffdf98,inset 0 0 0 2.5px #c48621}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@keyframes shine{to{background-position:-200% 0}}@keyframes ring{0%{box-shadow:0 0 0 0 #f2bf5f99}80%,100%{box-shadow:0 0 0 18px #f2bf5f00}}@keyframes ringwa{0%{box-shadow:0 0 0 0 #25c06399}80%,100%{box-shadow:0 0 0 18px #25c06300}}@keyframes glint{0%,35%{left:-40%}80%,to{left:125%}}@keyframes flip{to{transform:rotateY(360deg)}}@keyframes fall{to{transform:translateY(820px) rotate(220deg)}}
+.anim .rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}.anim .rv.in{opacity:1;transform:none}
+.anim .say span{opacity:.15;transition:opacity .45s}.anim .say span.in{opacity:1}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>if("IntersectionObserver"in window&&!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("anim")</script>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid var(--line)}header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px}
+.brand{font-weight:800;font-size:18px;color:#fff;text-decoration:none;white-space:nowrap}.wal{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 14px 4px 8px;border-radius:99px;background:var(--wine);color:#fff;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pb{height:3px}.pb i{display:block;height:100%;background:var(--gold);transform:scaleX(0);transform-origin:0;transition:transform .5s}
+.hero{padding-top:clamp(16px,3vw,32px)}.hero .two>div:first-child{order:2}
+.ph{position:relative;border-radius:28px;overflow:hidden}.ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}.ph>i{position:absolute;top:-60px;animation:fall 9s linear infinite}
+.ph p{position:absolute;inset:auto 14px 14px;background:#140e0be6;border-radius:16px;padding:12px 18px;font-weight:600;line-height:1.35}
+.pts{display:grid;gap:10px;margin:22px 0}.pts li{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:11px 14px;line-height:1.3}.pts b{display:block;font-weight:600}.pts small{color:var(--mute);font-size:15px}.pts .ic{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--wine);color:var(--gold);font-weight:800;font-size:17px}
+@media(max-width:820px){.hero .two>div:first-child{order:0}.ph img{aspect-ratio:1/.86}}
+.cr{display:flex;align-items:center;justify-content:center;gap:16px;padding:0 16px;margin-bottom:clamp(48px,6vw,80px)}.cr p{line-height:1.35}.cr b{display:block;color:var(--gold);font-weight:600}.cr p span{color:var(--mute);font-size:16px}
+.cs{flex:none;width:58px;height:58px;border-radius:50%;position:relative;box-shadow:inset 0 0 0 2px #6f5b45}.cs::after{content:"✓";position:absolute;inset:0;display:grid;place-items:center;color:var(--gold);font-size:24px;opacity:0;transition:opacity .3s .3s}.cs .coin{animation:flip 2.6s linear infinite}.got .cs .coin{visibility:hidden}.got .cs::after{opacity:1}
+.fly{position:fixed;z-index:7;pointer-events:none}
+</style>
+<header><div class="w"><a class="brand" href="#top">Күшіңді <em>оят</em></a><a class="wal" id="wal" href="#baga"><i class="coin sm" aria-hidden="true" style="font-style:normal">₸</i><span id="wt">0/7 монета</span></a></div><div class="pb"><i id="pb"></i></div></header>
+
+<main id="top">
+<section class="hero"><div class="w two">
+<div class="ph"><img src="me.webp" width="1000" height="1250" alt="Қуаныш таудың етегінде, турник жанында тұр"><i class="coin sm" style="left:7%;font-style:normal" aria-hidden="true">₸</i><i class="coin sm" style="left:24%;animation-delay:-5s;font-style:normal" aria-hidden="true">₸</i><i class="coin sm" style="left:78%;animation-delay:-2.5s;font-style:normal" aria-hidden="true">₸</i><i class="coin sm" style="left:91%;animation-delay:-7s;font-style:normal" aria-hidden="true">₸</i><p>Қуаныш, фитнес жаттықтырушы.<br><em>Сенің 6 айлық жүйең дайын</em></p></div>
+<div><h1>Денеңді <em>6 айда</em> жүйемен өзгерт</h1>
+<ul class="pts"><li><span class="ic">3–5</span><span><b>Аптасына 3–5 жаттығу</b><small>Залға арналған дайын жоспар</small></span></li><li><span class="ic">БЖУ</span><span><b>Тамақтану жүйесі</b><small>Салмақ қосуға да, арықтауға да</small></span></li><li><i class="coin" style="flex:none;width:44px;height:44px;font-size:21px;font-style:normal" aria-hidden="true">₸</i><span><b>7 монета, 7 000 ₸ жеңілдік</b><small>Төменге түскен сайын жинайсың</small></span></li></ul>
+<a class="btn" href="#ozgeris">Қалай өзгеретінімді көру</a></div>
+</div></section>
+<div class="cr"><span class="cs"><i class="coin" aria-hidden="true" style="font-style:normal">₸</i></span><p><b>+1 000 ₸ жеңілдік</b><span>Енді өзіңнің өзгерісіңді көр</span></p></div>
+
+<style>
+.sim{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,4vw,52px);align-items:center;margin-top:28px}
+.stage{position:relative;border-radius:18px;overflow:hidden;background:radial-gradient(circle at 50% 38%,#8a5c1c,#4b1f24 72%)}.stage svg{display:block;width:100%;height:auto;max-height:520px}.stage b{position:absolute;left:12px;bottom:12px;background:var(--gold);color:var(--dark);border-radius:99px;padding:5px 16px;font-size:15px}
+fieldset{border:0;margin:0;padding:5px;display:flex;gap:6px;background:var(--bg);border-radius:14px}fieldset label{flex:1;position:relative;display:grid;place-items:center;min-height:48px;border-radius:10px;color:var(--mute);font-weight:600;cursor:pointer}fieldset input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}fieldset label:has(:checked){background:var(--wine);color:#fff}fieldset label:has(:focus-visible){outline:3px solid #fff}
+.day{display:flex;justify-content:space-between;align-items:baseline;margin-top:22px}.day output{font-weight:800;font-size:22px}#days{width:100%;height:46px;margin:0;accent-color:var(--gold);cursor:pointer}.months{display:flex;justify-content:space-between;color:var(--mute);font-size:14px}
+.res{background:var(--wine);border-radius:18px;padding:22px;text-align:center;margin-top:20px}.res b{display:block;font-weight:800;font-size:clamp(48px,7vw,72px);line-height:1.1;letter-spacing:-.02em;color:#ffd37f;font-variant-numeric:tabular-nums}.res p{color:#efe0dc}#now{min-height:3.1em;margin-top:8px}
+.fine{color:var(--mute);font-size:14.5px;margin-top:14px}@media(max-width:820px){.sim{grid-template-columns:minmax(0,1fr)}.stage svg{max-height:330px}}
+</style>
+<section id="ozgeris"><div class="w"><h2 class="rv">Қанша күнде <em>қалай өзгересің?</em></h2><p class="lead rv">Ползунокты жылжыт та, атлет формаға дейінгі жолыңды көр.</p>
+<div class="card gold sim rv"><div class="stage"><svg id="body" viewBox="0 0 300 400" role="img" aria-label="Бағдарлама күніне қарай өзгеретін дене суреті"></svg><b id="tag"></b></div>
+<div><fieldset aria-label="Қазіргі денең"><label><input type="radio" name="from" id="thin" value="thin" checked>Арықпын</label><label><input type="radio" name="from" id="heavy" value="heavy">Толықпын</label></fieldset>
+<div class="day"><label for="days">Бағдарламадағы күнің</label><output id="dayOut" for="days">60-күн</output></div><input type="range" id="days" min="0" max="180" value="60"><div class="months" aria-hidden="true"><span>Бастау</span><span>2 ай</span><span>4 ай</span><span>6 ай</span></div>
+<div class="res"><b id="pct">33%</b><p>атлет формаға дейінгі жолдан өттің</p><p id="now"></p></div>
+<p class="fine">Сурет пен пайыз 6 айлық бағдарламаның жүрілген бөлігін шартты түрде көрсетеді. Нақты нәтиже әр адамда әртүрлі.</p></div></div></div></section>
+<div class="cr"><span class="cs"><i class="coin" aria-hidden="true" style="font-style:normal">₸</i></span><p><b>+1 000 ₸ жеңілдік</b><span>Енді ең маңыздысын оқы</span></p></div>
+
+<style>
+.ctr{text-align:center}.ctr .lead{margin-inline:auto}.say{font-size:clamp(32px,5.4vw,64px)}
+.g3{max-width:620px;margin:32px auto 0}.slots{display:flex;justify-content:center;gap:clamp(5px,1.6vw,10px);margin-top:18px}.slots i{font-style:normal;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:16px;color:#6f5b45;box-shadow:inset 0 0 0 2px #6f5b45;transition:background .3s,color .3s}.slots .on{color:#7c4c0a;background:radial-gradient(circle at 34% 28%,#fff5d4,#f5c65d 44%,#cc8b20);box-shadow:inset 0 0 0 2px #ffdf98}.cnt{color:var(--gold);font-weight:600;margin-top:14px}.g3 h3{font-size:clamp(22px,2.6vw,29px)}.g3 .lead{margin-top:8px}
+</style>
+<section class="ctr"><div class="w"><h2 class="say"><span>Бұлшықет</span> <span>залда</span> <span>емес,</span> <span><em>демалыста</em></span> <span><em>өседі.</em></span> <span>Саған</span> <span>көп</span> <span>жаттығу</span> <span>емес,</span> <span><em>жүйе</em></span> <span>керек</span></h2>
+<p class="lead rv">Дұрыс жаттығу, дұрыс тамақ, ұйқы және тәртіп бірге жұмыс істегенде ғана дене өзгереді. Бағдарлама осы төртеуіне құрылған.</p>
+<div class="card gold g3 rv"><h3>Әр монета бағаны 1 000 ₸-ге түсіреді</h3><p class="lead">Төменге түсе бер, олар балансыңа өзі жиналады.</p><div class="slots" id="s1" aria-hidden="true"></div><p class="cnt" id="s1t"></p></div></div></section>
+<div class="cr"><span class="cs"><i class="coin" aria-hidden="true" style="font-style:normal">₸</i></span><p><b>+1 000 ₸ жеңілдік</b><span>Шәкірттерім не істей алды?</span></p></div>
+
+<style>
+.proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}.num{font-weight:800;font-size:clamp(44px,7vw,80px);line-height:1.08;letter-spacing:-.03em;white-space:nowrap;font-variant-numeric:tabular-nums}.proof small{display:block;color:var(--mute);margin-top:8px;font-size:15px}@media(max-width:560px){.proof{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section><div class="w"><h2 class="rv">Олар да <em>бір күні бастады</em></h2><div class="proof"><div class="card gold rv"><div class="num shine">−<span data-n="11">11</span> кг</div><p>Батыр салмағынан тастады</p><small>131 → 120 кг</small></div><div class="card gold rv"><div class="num shine"><span data-n="15">15</span> рет</div><p>Дархан турникте тартылады</p><small>Бастағанда 3 рет тартылатын</small></div></div></div></section>
+<div class="cr"><span class="cs"><i class="coin" aria-hidden="true" style="font-style:normal">₸</i></span><p><b>+1 000 ₸ жеңілдік</b><span>Фотоларын ашып көр</span></p></div>
+
+<style>
+.rnd{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--gold);background:none;color:var(--gold);font-size:20px;cursor:pointer}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 18px;margin-top:28px}@media(max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.gal{grid-template-columns:minmax(0,1fr)}}
+.gal button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);cursor:zoom-in}.pair{display:grid;grid-template-columns:1fr 1fr;gap:3px;position:relative}.pair img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .4s}.gal button:hover img{transform:scale(1.04)}.pair span{position:relative;overflow:hidden}.pair b{position:absolute;left:8px;bottom:8px;background:#140e0be6;color:#fff;border-radius:99px;padding:3px 12px;font-weight:600;font-size:14px}.pair span+span b{background:var(--gold);color:var(--dark)}
+.cap{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:12px}.cap b{color:var(--gold);font-size:20px;font-weight:800;white-space:nowrap}
+dialog{border:0;padding:14px;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:none;color:#fff}dialog::backdrop{background:#080504f0}dialog[open]{display:grid;place-content:center;justify-items:center;gap:14px}dialog .pair{width:min(94vw,900px,110vh)}dialog p{font-weight:600;font-size:18px}
+</style>
+<section id="natije"><div class="w"><h2 class="rv">Шәкірттерімнің <em>бұрынғысы мен қазіргісі</em></h2><p class="lead rv">Алты шәкірт, алты нәтиже. Фотоны басып, үлкейтіп көр.</p><div class="gal" id="gal"></div>
+<p class="fine">Нәтиже әр адамда әртүрлі. Ол жаттығуды, тамақты және ұйқыны қалай ұстанғаныңа байланысты.</p></div></section>
+<dialog id="lb" aria-label="Шәкірттің нәтижесі"><div class="pair" id="lbp"></div><p id="lbt"></p><button class="rnd" type="button" id="lbc" aria-label="Жабу">✕</button></dialog>
+<div class="cr"><span class="cs"><i class="coin" aria-hidden="true" style="font-style:normal">₸</i></span><p><b>+1 000 ₸ жеңілдік</b><span>Мұны саған кім үйретеді?</span></p></div>
+
+<style>
+.who .pair,.who>img{border-radius:24px;overflow:hidden}.who>img{width:100%;aspect-ratio:1/1.05;object-fit:cover;object-position:50% 35%}dl{margin-top:24px}dl div{display:flex;align-items:baseline;gap:20px;padding:14px 0;border-top:1px solid var(--line)}dt{order:2}dd{min-width:5.2em;font-weight:800;font-size:clamp(25px,3vw,35px);line-height:1.2;color:var(--gold);font-variant-numeric:tabular-nums}.win{margin-top:clamp(32px,5vw,56px)}
+</style>
+<section><div class="w"><div class="two who"><div class="pair rv"><span><img src="me-do.webp" width="640" height="800" loading="lazy" alt="Қуаныш бұрын, жағажайда жүгіріп келеді"><b>Бұрын</b></span><span><img src="me-posle.webp" width="640" height="800" loading="lazy" alt="Қуаныш қазір, брусьяда"><b>Қазір</b></span></div>
+<div><h2 class="rv">Сенімен жұмыс істейтін адам <em>Қуаныш</em></h2><p class="lead rv">Бала кезімнен спорттамын. Өзім жүрген жолды енді саған көрсетемін.</p><dl><div class="rv"><dt>өзім жаттығып келемін</dt><dd><span data-n="15">15</span>+ жыл</dd></div><div class="rv"><dt>адамдармен жұмыс істеймін</dt><dd><span data-n="6">6</span>+ жыл</dd></div><div class="rv"><dt>адамға көмектестім</dt><dd><span data-n="1000">1000</span>+</dd></div><div class="rv"><dt>Instagram оқырманы</dt><dd><span data-n="6700">6 700</span>+</dd></div></dl></div></div>
+<div class="two who win"><div><h2 class="rv">Жарыста да <em>бірінші орын</em></h2><p class="lead rv">Southern Forpost 2025 турнирінде тұғырдың бірінші сатысына көтерілдім.</p></div><img class="rv" src="podium.webp" width="800" height="1000" loading="lazy" alt="Қуаныш мойнында медальмен тұғырдың бірінші сатысында тұр"></div></div></section>
+<div class="cr"><span class="cs"><i class="coin" aria-hidden="true" style="font-style:normal">₸</i></span><p><b>+1 000 ₸ жеңілдік</b><span>Бағдарламаның ішін ашып көр</span></p></div>
+
+<style>
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}.g2 p{color:var(--mute);margin-top:8px}.g2 .t{display:inline-block;background:var(--gold);color:var(--dark);font-weight:800;border-radius:99px;padding:4px 16px;margin-bottom:14px}.g2 .gold{background:linear-gradient(160deg,#4b1f24,#1c1613 70%)}@media(max-width:560px){.g2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="bagdarlama"><div class="w"><h2 class="rv">Алты айда <em>не істейсің?</em></h2><p class="lead rv">Келесі кезеңге күнтізбе бойынша емес, техникаң мен күшің дайын болғанда өтесің.</p>
+<div class="g2"><div class="card rv"><span class="t">1–2 ай</span><h3>Бейімделу</h3><p>Аптасына 3 жаттығу. Техника мен залға үйренесің.</p></div><div class="card rv"><span class="t">3–4 ай</span><h3>Сплит</h3><p>Аптасына 4 жаттығу. Дененің үсті мен астын бөлек жаттықтырасың.</p></div><div class="card rv"><span class="t">5–6 ай</span><h3>Прогрессия</h3><p>Аптасына 4–5 жаттығу. Жұмыс салмағың жүйелі түрде өседі.</p></div><div class="card gold rv"><span class="t">Бонус</span><h3>Өмірді өзгертетін читкодтар</h3><p>Мотивация жоқ кезде тәртіпті ұстау, әдет құру, ұйқы мен энергияны реттеу.</p></div></div></div></section>
+<div class="cr"><span class="cs"><i class="coin" aria-hidden="true" style="font-style:normal">₸</i></span><p><b>+1 000 ₸ жеңілдік</b><span>Енді бағаңды аш</span></p></div>
+
+<style>
+.buy{text-align:center}.buy .slots{margin:16px 0 8px}.old{position:relative;display:inline-block;font-weight:800;font-size:clamp(30px,5vw,40px);color:#ab9e8f}.old::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:5px;border-radius:3px;background:#ff4f3a;transform:rotate(-7deg);transition:transform .45s}.off{display:inline-block;margin-left:14px;padding:5px 12px;border-radius:10px;background:#cf2d1d;color:#fff;font-weight:800;vertical-align:8px;transform:rotate(3deg);transition:transform .5s .2s cubic-bezier(.3,1.8,.5,1)}
+.wait .old::after{transform:rotate(-7deg) scaleX(0)}.wait .off{transform:rotate(-20deg) scale(0)}.sum{font-weight:800;font-size:clamp(56px,8vw,76px);line-height:1.1;letter-spacing:-.03em;color:var(--gold);white-space:nowrap;font-variant-numeric:tabular-nums}.buy .btn{width:100%;margin-top:18px}
+.steps{display:grid;gap:10px;margin-top:20px;text-align:left}.steps li{display:flex;gap:14px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 16px}.steps i{font-style:normal;flex:none;width:32px;height:32px;border-radius:50%;background:var(--gold);color:var(--dark);display:grid;place-items:center;font-weight:800}
+.mods{margin-top:24px}.mods li{padding:16px 0;border-top:1px solid var(--line);font-weight:600;font-size:18px}
+.faq{max-width:780px}details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:10px}details[open]{border-color:var(--gold)}summary{position:relative;list-style:none;cursor:pointer;font-weight:600;padding:18px 54px 18px 20px}summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:20px;top:12px;color:var(--gold);font-size:26px;line-height:1.4}details[open] summary::after{content:"–"}details p{padding:0 20px 20px;color:var(--mute)}
+.end{background:linear-gradient(#0f0b0900,#4b1f24 88%),url(back.webp) 50% 40%/cover;padding:clamp(240px,34vw,400px) 0 clamp(40px,5vw,64px)}.end .btn{margin-top:22px}footer{padding:28px 0;color:var(--mute);font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}footer a{color:#fff}
+</style>
+<section id="baga"><div class="w two"><div><h2 class="rv">Толық бағдарламада <em>не бар?</em></h2><ul class="mods"><li class="rv">6 айлық жаттығу жоспары</li><li class="rv">Тамақтану жүйесі: калория, БЖУ, тамақ кестесі</li><li class="rv">«Читкод» бонус сабақтары</li><li class="rv">Жабық Telegram арна</li></ul></div>
+<div class="card gold buy" id="buyc"><h3>«Күшіңді оят» бағдарламасы</h3><div class="slots" id="s2" aria-hidden="true"></div><p class="fine" id="ex" style="margin:0 0 12px"></p><div><s class="old" style="text-decoration:none">9 990 ₸</s><span class="off">−70%</span></div><div class="sum"><span id="sum">2 990</span> ₸</div>
+<a class="btn wa" id="buy" href="https://wa.me/77477981109">WhatsApp-та қосыламын</a>
+<ol class="steps"><li><i>1</i>Батырманы басып, дайын хабарламаны жібер</li><li><i>2</i>Төлем деректерін алып, 2 990 ₸ аудар</li><li><i>3</i>Чекті сол чатқа сал, арнаға қосамын</li></ol><p class="fine">WhatsApp: +7 747 798 11 09</p></div></div></section>
+<section><div class="w"><div class="faq"><h2 class="rv">Жиі қойылатын <em>сұрақтар</em></h2><div style="height:16px"></div><details class="rv"><summary>Залға бұрын бармасам, бола ма?</summary><p>Болады. Бірінші апта залға үйренуге және техниканы жеңіл салмақпен бекітуге арналған.</p></details><details class="rv"><summary>Жеке бақылау бар ма?</summary><p>Жоқ, бұл өзің орындайтын дайын бағдарлама. Әр сабақтың соңында нақты бір тапсырма бар, сондықтан келесі қадамың белгілі.</p></details><details class="rv"><summary>Салмақ қосуға ма, арықтауға ма?</summary><p>Екеуіне де. Күш жаттығулары бірдей, ал калория, кардио және қадам саны мақсатыңа қарай өзгереді.</p></details><details class="rv"><summary>Нәтижеге кепілдік бар ма?</summary><p>Нәтиже жаттығуды, тамақты және ұйқыны қаншалықты ұстанғаныңа, сондай-ақ денеңнің ерекшелігіне байланысты. Бағдарлама анық жүйе береді, орындау өз қолыңда.</p></details><details class="rv"><summary>Жарақатым немесе ауруым бар болса ше?</summary><p>Алдымен дәрігермен кеңес. Жаттығу кезінде ауырсыну сезсең, тоқта.</p></details></div></div></section>
+<section class="end"><div class="w"><h2>Сенің дүйсенбің <em>бүгін басталады</em></h2><a class="btn" href="#baga">2 990 ₸, қосыламын</a></div></section>
+</main>
+<footer><div class="w"><span>Күшіңді оят, Team Kuanyshko</span><span>Жаттық • Өзгер • Дамы</span><a href="https://wa.me/77477981109">WhatsApp: +7 747 798 11 09</a></div></footer>
+
+<script>
+{
+const WHATSAPP="77477981109"; /* тапсырыс келетін нөмір */
+const FULL=9990,STEP=1000; /* бастапқы баға және бір монетаның құны */
+const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)],anim=document.documentElement.classList.contains("anim");
+const sp=n=>Math.round(n).toString().replace(/\B(?=(\d{3})+$)/g,"\u00a0");
+
+/* ШӘКІРТТЕР */
+const CASES=[["danil","Данил","60 → 77 кг"],["igor","Игорь","60 → 75 кг"],["batyr","Батыр","131 → 120 кг"],["nurzhan","Нұржан","100 → 91 кг"],["darkhan","Дархан","турник 3 → 15"],["ratmir","Ратмир","76 → 80 кг"]];
+const pair=([f,n])=>`<span><img src="${f}-1.webp" width="640" height="800" loading="lazy" alt="${n}, бұрын"><b>Бұрын</b></span><span><img src="${f}-2.webp" width="640" height="800" loading="lazy" alt="${n}, кейін"><b>Кейін</b></span>`;
+$("gal").innerHTML=CASES.map((c,i)=>`<div><button type="button" data-i="${i}" aria-label="${c[1]}, үлкейту"><span class="pair">${pair(c)}</span></button><div class="cap"><h3>${c[1]}</h3><b>${c[2]}</b></div></div>`).join("");
+$("gal").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const c=CASES[b.dataset.i];$("lbp").innerHTML=pair(c);$("lbt").textContent=c[1]+": "+c[2];$("lb").showModal()});
+$("lbc").onclick=()=>$("lb").close();$("lb").onclick=e=>{if(e.target===$("lb"))$("lb").close()};
+
+/* ДЕНЕ СУРЕТІ: бастапқы дене мен атлет дененің арасындағы өлшемдер */
+const BODY={thin:{sh:49,ch:39,wa:33,hi:35,ua:9.5,fa:7.5,th:17,ne:10,he:22,df:.12,be:0},heavy:{sh:62,ch:60,wa:69,hi:61,ua:18,fa:13,th:30,ne:17,he:26,df:0,be:1},fit:{sh:70,ch:61,wa:41,hi:42,ua:19,fa:13,th:26,ne:16,he:23,df:1,be:0}};
+const curve=p=>{let d=`M${p[0]}`;for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],c=p[i+1],e=p[i+2]||c;d+=`C${[b[0]+(c[0]-a[0])/6,b[1]+(c[1]-a[1])/6,c[0]-(e[0]-b[0])/6,c[1]-(e[1]-b[1])/6,c[0],c[1]].map(v=>v.toFixed(1))}`}return d};
+const limb=p=>{const L=[],R=[];p.forEach(([x,y,r],i)=>{const a=p[i-1]||p[i],b=p[i+1]||p[i],k=Math.hypot(b[0]-a[0],b[1]-a[1]),nx=(b[1]-a[1])/k,ny=(a[0]-b[0])/k;L.push([x+nx*r,y+ny*r]);R.unshift([x-nx*r,y-ny*r])});return curve([...L,...R])+"Z"};
+const both=s=>s+`<g transform="matrix(-1 0 0 1 300 0)">${s}</g>`;
+const figure=(from,t)=>{
+  const A=BODY[from],Z=BODY.fit,o={};for(const k in A)o[k]=A[k]+(Z[k]-A[k])*t;
+  const c=150,x=c+o.sh,skin="#dfa47b",dark="#b9754c";
+  const half=[[c+o.ne,78],[c+o.ne+9,96],[x-8,107],[x+1,124],[c+o.ch,160],[c+o.ch-1,185],[c+(o.wa+o.ch)/2-1,216],[c+o.wa,250],[c+o.hi,286],[c+o.hi+2,312]];
+  const torso=curve([...half,...half.map(([a,b])=>[300-a,b]).reverse()])+"Z";
+  const u=o.ua,f=o.fa;
+  const arm=limb([[x-u*1.15,110,u*.12],[x-u*.75,115,u*.62],[x-u*.2,130,u*1.02],[x+4,158,u*.95],[x+9,186,u*.88],[x+13,214,f*.92],[x+17,238,f*1.05],[x+20,270,f*.78],[x+21,296,f*.55]]);
+  const hand=`<ellipse cx="${x+21}" cy="306" rx="${f*.72+1}" ry="13" fill="${skin}"/>`;
+  const leg=limb([[c+o.hi*.52,300,o.th*.98],[c+o.hi*.56,340,o.th],[c+o.hi*.58,380,o.th*.84],[c+o.hi*.58,420,o.th*.7]]);
+  const shorts=limb([[c+o.hi*.5,292,o.hi*.5+1],[c+o.hi*.52,330,o.hi*.52+4],[c+o.hi*.58,366,o.hi*.58+1]]);
+  const s=o.df,w=o.ch,line=(d,k=1,q=2.6)=>`<path d="${d}" fill="none" stroke="${dark}" stroke-width="${q}" stroke-linecap="round" opacity="${(s*k).toFixed(2)}"/>`;
+  const cuts=line(`M${c+3} 164Q${c+w*.45} 178 ${c+w*.86} 152`)+`<path d="M${c+3} 164Q${c+w*.45} 178 ${c+w*.86} 152Q${c+w*.5} 163 ${c+3} 156Z" fill="${dark}" opacity="${(s*.55).toFixed(2)}"/>`
+   +[190,212,234].map(y=>line(`M${c+3} ${y}Q${c+11} ${y+4} ${c+o.wa*.44} ${y-2}`,.75)).join("")+line(`M${c+o.wa*.5} 182Q${c+o.wa*.6} 220 ${c+o.wa*.46} 262`,.7)
+   +line(`M${c+o.hi*.95} 262Q${c+o.hi*.7} 280 ${c+o.hi*.42} 292`,.8)+[178,190,202].map((y,i)=>line(`M${c+w*.9-i*3} ${y}l-9 6`,.6)).join("")
+   +line(`M${x-u*1.05} 118Q${x-u*.75} 142 ${x+3} 152`,.8)+line(`M${x+5-u*.3} 160Q${x+9-u*.1} 182 ${x+8} 200`,.6)+line(`M${c+5} 104Q${c+22} 98 ${x-20} 106`,.55);
+  const nip=`<circle cx="${c+w*.56}" cy="152" r="2.6" fill="${dark}"/>`;
+  const belly=o.be>.02?`<g fill="none" stroke="${dark}" stroke-width="2.6" stroke-linecap="round" opacity="${o.be.toFixed(2)}"><path d="M${c-o.wa*.62} 274Q${c} 296 ${c+o.wa*.62} 274M${c+8} 170Q${c+30} 178 ${c+w*.72} 164M${c-8} 170Q${c-30} 178 ${c-w*.72} 164"/></g>`:"";
+  const h=o.he;
+  return `<ellipse cx="150" cy="190" rx="138" ry="180" fill="#f2bf5f" opacity=".14"/>${both(`<path d="${leg}" fill="${skin}"/>`)}${both(`<path d="${arm}" fill="${skin}"/>${hand}`)}<path d="${torso}" fill="${skin}"/>
+  <path d="M${c-o.ne} 74Q${c} 100 ${c+o.ne} 74V92Q${c} 104 ${c-o.ne} 92Z" fill="${dark}" opacity=".55"/><path d="M${c} 108V262" stroke="${dark}" stroke-width="2.4" stroke-linecap="round" opacity="${(s*.7).toFixed(2)}"/>${both(cuts+nip)}${belly}<ellipse cx="150" cy="258" rx="2.2" ry="3.4" fill="${dark}"/>
+  ${both(`<path d="${shorts}" fill="#000"/>`)}<path d="M${c-o.hi-2} 283Q${c} 293 ${c+o.hi+2} 283V297Q${c} 307 ${c-o.hi-2} 297Z" fill="#fff"/>
+  ${both(`<ellipse cx="${c+h}" cy="52" rx="4.5" ry="8" fill="${skin}"/>`)}<path d="M${c-h} 40Q${c-h} 14 ${c} 14Q${c+h} 14 ${c+h} 40V58Q${c+h-3} 84 ${c} 88Q${c-h+3} 84 ${c-h} 58Z" fill="${skin}"/>
+  <path d="M${c-h-2} 46Q${c-h-6} 6 ${c} 6Q${c+h+6} 6 ${c+h+2} 46L${c+h-4} 34Q${c+4} 24 ${c-h+5} 34Z" fill="#111"/>
+  ${both(`<path d="M${c+6} 47q5-3 10 0" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round"/><circle cx="${c+10.5}" cy="53" r="1.9" fill="#111"/>`)}<path d="M150 56v8M${c-6} ${72}Q${c} ${72+4*t} ${c+6} 72" fill="none" stroke="${dark}" stroke-width="2.4" stroke-linecap="round"/>`;
+};
+const STAGE=[[0,"Бастау нүктесі","Өлшеміңді, салмағыңды және фотоңды жазып аласың."],[1,"Бейімделу","Аптасына 3 жаттығу. Техника мен залға үйренесің."],[61,"Сплит","Аптасына 4 жаттығу. Дененің үсті мен астын бөлек жаттықтырасың."],[121,"Прогрессия","Аптасына 4–5 жаттығу. Жұмыс салмағың жүйелі түрде өседі."],[180,"Атлет форма","6 айлық жол толық жүрілді. Енді форманы ұстап тұрасың."]];
+const draw=()=>{
+  const d=+$("days").value,from=$("heavy").checked?"heavy":"thin",s=STAGE.filter(e=>d>=e[0]).pop();
+  $("body").innerHTML=figure(from,d/180);$("dayOut").textContent=d+"-күн";$("pct").textContent=Math.round(d/1.8)+"%";$("tag").textContent=s[1];$("now").textContent=s[2];
+  const t=`Сәлем, Қуаныш! «Күшіңді оят» бағдарламасына қосыламын. Мақсатым: ${from==="heavy"?"арықтау":"салмақ қосу"}.`;
+  $("buy").href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+};
+["days","thin","heavy"].forEach(i=>{$(i).addEventListener("input",draw);$(i).addEventListener("change",draw)});draw();
+
+
+
+/* КӨРІНГЕНДЕ ҚОЗҒАЛАТЫН НӘРСЕЛЕР */
+if(anim){
+  const seen=(els,th,fn)=>{const o=new IntersectionObserver(r=>r.forEach(x=>{if(x.isIntersecting){o.unobserve(x.target);fn(x.target)}}),{threshold:th});els.forEach(e=>o.observe(e))};
+  all(".rv").forEach(e=>{e.style.transitionDelay=Math.min([...e.parentNode.children].indexOf(e),4)*80+"ms"});
+  seen(all(".rv"),.1,e=>e.classList.add("in"));
+  seen(all(".say"),.35,h=>[...h.children].forEach((s,i)=>setTimeout(()=>s.classList.add("in"),i*210)));
+  seen(all("[data-n]"),.5,e=>{const to=+e.dataset.n,t0=performance.now();const go=t=>{const k=Math.min(1,Math.max(0,(t-t0)/1500));e.textContent=sp(to*(1-(1-k)**3));if(k<1)requestAnimationFrame(go)};requestAnimationFrame(go)});
+}
+
+/* МОНЕТАЛАР: көрінген монета әмиянға ұшады, баға жанында жеңілдікке айналады */
+const rows=all(".cr"),N=rows.length,wal=$("wal"),box=$("buyc");
+const slots=["s1","s2"].map(i=>{$(i).innerHTML="<i>₸</i>".repeat(N);return[...$(i).children]});
+let have=0,spent=false;
+const pop=e=>anim&&e.animate([{transform:"scale(1)"},{transform:"scale(1.15)"},{transform:"scale(1)"}],320);
+const fly=(from,to,ms,done)=>{
+  const a=from.getBoundingClientRect(),b=to.getBoundingClientRect();
+  if(!anim||a.bottom<0||a.top>innerHeight)return done();
+  const c=document.createElement("i");c.className="coin fly";c.textContent="₸";c.style.cssText=`font-style:normal;left:${a.left}px;top:${a.top}px;width:${a.width}px;height:${a.height}px;font-size:${a.width/2}px`;document.body.append(c);
+  const x=b.left+b.width/2-a.left-a.width/2,y=b.top+b.height/2-a.top-a.height/2,s=b.width/a.width;
+  c.animate([{transform:"none"},{transform:`translate(${x*.2}px,${y*.4-24}px) scale(${(1+s)/2+.15}) rotateY(360deg)`,offset:.45},{transform:`translate(${x}px,${y}px) scale(${s}) rotateY(720deg)`}],{duration:ms,easing:"cubic-bezier(.45,.05,.35,1)"}).onfinish=()=>{c.remove();done()};
+};
+const show=()=>{$("wt").textContent=have?`${have}/${N} · −${sp(have*STEP)} ₸`:`0/${N} монета`;$("pb").style.transform=`scaleX(${have/N})`;slots[0].forEach((e,i)=>e.classList.toggle("on",i<have));$("s1t").textContent=have<N?`Балансыңда ${have} монета. Тағы ${N-have} қалды`:"7 монета жиналды! Енді бағаңды аш"};
+const spend=()=>{
+  spent=true;$("ex").textContent="Монеталар жеңілдікке айналып жатыр";let k=0;
+  slots[1].forEach((e,i)=>setTimeout(()=>fly(wal.querySelector(".coin"),e,520,()=>{e.classList.add("on");k++;$("sum").textContent=sp(FULL-k*STEP);pop($("sum").parentNode);if(k===N){$("ex").textContent=`7 монетаң ${sp(N*STEP)} ₸ жеңілдікке айналды`;box.classList.remove("wait");$("wt").textContent="−70% қосылды"}}),anim?i*260:0));
+};
+const check=()=>{
+  rows.forEach(r=>{const c=r.querySelector(".coin");if(r.done||c.getBoundingClientRect().top>innerHeight*.68)return;r.done=true;fly(c,wal.querySelector(".coin"),850,()=>{have++;if(!spent)show();pop(wal)});r.classList.add("got")});
+  if(!spent&&have===N&&$("s2").getBoundingClientRect().top<innerHeight*.75)spend();
+};
+box.classList.add("wait");$("sum").textContent=sp(FULL);$("ex").textContent="Монеталарың осында жұмсалады";show();
+let due=0;const ask=()=>{due||=requestAnimationFrame(()=>{due=0;check()})};
+addEventListener("scroll",ask,{passive:true});addEventListener("resize",ask);setInterval(()=>{if(!spent)ask()},500);
+}
+</script>
+</body>
+</html>
